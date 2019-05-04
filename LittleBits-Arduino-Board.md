@@ -8,9 +8,12 @@ The Arduino board (w6) needs to be powered from the power module (p4) while plug
 * Under `Tools|Port` select the appropriate port (e.g., COM4)
 * Run `Tools|Get Board Info` to test communications
 
+Put sketches (code) into `Documents|Arduino`
+
 ## Blink LED (Hello World)
 
-TODO
+Unfortunately, the LittleBits Arduino board does not have a built-in LED for the standard Blink demo. To get the Blink
+example working will require an additional littleBits Bright LED module (o14) or similar. Maybe we can solder some up ourselves using the bitSnaps or bitWire.
 
 ## Serial Communications
 
