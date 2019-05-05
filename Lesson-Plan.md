@@ -4,27 +4,27 @@ Familiarity with the Arduino programming environment (IDE). Introduction to the 
 
 # Week 2
 
-Programming concepts: variables, printing. Serial interface to Arduino. Hello World example.
+Programming concepts: variables, inputting text and numbers, printing output (`writeln`). Serial interface to Arduino. Hello World example.
 
 # Week 3
 
-Programming concepts: conditional execution (`if-then-else`). Extend Hello World example. Maybe start controlling robot.
-Robotic concepts: pins and I/O.
+Programming concepts: conditional execution (`if-then-else`). Write guessing game through serial interface.
 
 # Week 4
 
-Programming concepts: loops (`for` and `while`).
-Robotic concepts: proximity sensor.
+Robotic concepts: pins and I/O.
+Extend guessing game to use red, yellow and green LEDs (red too high, green too low, yellow right). Play around with different flashing patterns (e.g., red and green for right).
 
 # Week 5
 
-Programming concepts: functions.
-Robotic concepts: motor drive.
+Programming concepts: loops (`for` and `while`).
+Robotic concepts: littleBits proximity sensor.
 
 # Week 6
 
-# Week 7
+Programming concepts: functions.
+Robotic concepts: littleBits motor drive.
 
-# Week 8
+# Weeks 7 and 8
 
 Final project: program robot to move forward until it senses an obstacle, reverses a little, turns 90 degrees then proceeds forwards again. 
