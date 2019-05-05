@@ -9,16 +9,17 @@ Programming concepts: variables, printing. Serial interface to Arduino. Hello Wo
 # Week 3
 
 Programming concepts: conditional execution (`if-then-else`). Extend Hello World example. Maybe start controlling robot.
-Robotic concepts: proximity sensor.
+Robotic concepts: pins and I/O.
 
 # Week 4
 
 Programming concepts: loops (`for` and `while`).
-Robotic concepts: motor drive.
+Robotic concepts: proximity sensor.
 
 # Week 5
 
 Programming concepts: functions.
+Robotic concepts: motor drive.
 
 # Week 6
 
