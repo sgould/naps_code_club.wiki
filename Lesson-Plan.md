@@ -1,6 +1,6 @@
 # Week 1
 
-Familiarity with the Arduino programming environment (IDE). Introduction to the Arduino (difference between running a program on the Arduino and your computer). Introduction to the C programming language. Blink example.
+Familiarity with the Arduino programming environment (IDE). Introduction to the Arduino (difference between running a program on the Arduino and your computer). Introduction to the C programming language. Special note of semi-colons and braces. Blink example.
 
 # Week 2
 
