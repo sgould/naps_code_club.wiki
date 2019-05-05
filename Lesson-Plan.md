@@ -26,3 +26,5 @@ Robotic concepts: motor drive.
 # Week 7
 
 # Week 8
+
+Final project: program robot to move forward until it senses an obstacle, reverses a little, turns 90 degrees then proceeds forwards again. 
