@@ -1,8 +1,11 @@
 # Week 1
 
 * Introduction to Arduino hardware (and difference between running a program on the Arduino and your computer) 
-* Familiarity with the Arduino programming environment (IDE)
+* Familiarity with the Arduino programming environment (IDE); compiling and uploading code
 * Introduction to the C programming language. Special note of semi-colons, braces and case-sensitivity
+* Arduino Sketch programming concepts
+  * `setup()` and `loop()` functions
+  * `pinMode`, `digitalWrite` and `delay`
 * Run blink example and get kids to change speed of flashing and which LED flashes
 * Extension exercise: blink multiple LEDs in order
 
