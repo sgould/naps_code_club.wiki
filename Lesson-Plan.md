@@ -11,7 +11,7 @@
 
 # Week 2
 
-Programming concepts: variables, inputting text and numbers, printing output (`writeln`). Serial interface to Arduino. Hello World example.
+Programming concepts: variables and statements, inputting text and numbers, printing output (`writeln`). Serial interface to Arduino. Hello World example.
 
 # Week 3
 
@@ -29,9 +29,10 @@ Robotic concepts: littleBits proximity sensor.
 
 # Week 6
 
-Programming concepts: functions.
+Programming concepts: functions and scope (global vs local variables).
 Robotic concepts: littleBits motor drive.
 
 # Weeks 7 and 8
 
+Programming concepts: recursion
 Final project: program robot to move forward until it senses an obstacle, reverses a little, turns 90 degrees then proceeds forwards again. 
