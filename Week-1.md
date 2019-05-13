@@ -26,7 +26,7 @@ void loop() {
 }
 ```
 
-Note the semi-colons (`;`) at the end of each line are important and so are the braces (`{}`) around code. Unlike Python, which you may have already learned, white-space is not important in C programming.
+Note that the semi-colons (`;`) at the end of each line are important and so are the braces (`{}`) around code. The code is also case-sensitive so be careful with capital and lowercase letters. Unlike Python, which you may have already learned, white-space is not important in C programming. Everything after `//` is treated as a comment and will be ignored by the compiler (but is useful for programmers to document what they are doing).
 
 Once you have your code working try flash the LED at a different rate.
 
