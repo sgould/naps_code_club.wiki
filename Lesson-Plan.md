@@ -34,5 +34,6 @@ Robotic concepts: littleBits motor drive.
 
 # Weeks 7 and 8
 
-Programming concepts: recursion
+Programming concepts: recursion.
+Robotics concepts: circuit diagrams.
 Final project: program robot to move forward until it senses an obstacle, reverses a little, turns 90 degrees then proceeds forwards again. 
