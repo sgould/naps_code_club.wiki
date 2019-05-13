@@ -37,3 +37,5 @@ const int YELLOW_PIN = 10;
 const int GREEN_PIN = 8;
 const int BLUE_PIN = 6;
 ```
+
+You can save your code to your computer by clicking the ![](https://github.com/sgould/naps_code_club/blob/master/images/menu.png) button and choosing Save.
