@@ -4,7 +4,7 @@ This week we will be programming Arduino Nano boards.
 
 Code for Arduinos is written in the C programming language. To get the code onto
 the board you must first compile it ![](https://github.com/sgould/naps_code_club/blob/master/images/compile.png)
-and then upload it to you board ![](https://github.com/sgould/naps_code_club/blob/master/images/upload.png). Of course the board must first be connected to your computer via the USB port. You will get an error message if your code fails to compile or can't be uploaded.
+and then upload it to you board ![](https://github.com/sgould/naps_code_club/blob/master/images/upload.png). Of course the board must first be connected to your computer via the USB port. Make sure you have the right board (sometimes called device) selected and the Chrome CodeBench app installed. You will get an error message if your code fails to compile or can't be uploaded.
 
 Try the compile and upload the following program to make an LED flash.
 
