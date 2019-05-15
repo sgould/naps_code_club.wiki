@@ -9,9 +9,13 @@
 * Run blink example and get kids to change speed of flashing and which LED flashes
 * Extension exercise: blink multiple LEDs in order
 
+[Week 1 Handout](https://github.com/sgould/naps_code_club/wiki/Week-1)
+
 # Week 2
 
 Programming concepts: variables and statements, inputting text and numbers, printing output (`writeln`). Serial interface to Arduino. Hello World example.
+
+[Week 2 Handout](https://github.com/sgould/naps_code_club/wiki/Week-2)
 
 # Week 3
 
