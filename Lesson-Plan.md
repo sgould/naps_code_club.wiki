@@ -13,13 +13,13 @@
 
 # Week 2
 
-Programming concepts: variables and statements, inputting text and numbers, printing output (`writeln`). Serial interface to Arduino. Hello World example.
+Programming concepts: variables and statements, inputting text (`Serial.readString`) and numbers (`Serial.parseInt`), printing output (`writeln`). Serial interface to Arduino. Hello World example.
 
 [Week 2 Handout](https://github.com/sgould/naps_code_club/wiki/Week-2)
 
 # Week 3
 
-Programming concepts: conditional execution (`if-then-else`). Write guessing game through serial interface.
+Programming concepts: conditional execution (`if-then-else`). Generating random numbers. Write guessing game through serial interface.
 
 # Week 4
 
