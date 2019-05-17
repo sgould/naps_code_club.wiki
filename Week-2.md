@@ -41,8 +41,7 @@ void loop() {
 }
 ```
 
-Instead of having to type in all this code yourself you can download it from this link:
-https://raw.githubusercontent.com/sgould/naps_code_club/master/lessons/week2/week2.ino
+Instead of having to type in all this code yourself you can download it (with a few extra bells and whistles) from this link: https://raw.githubusercontent.com/sgould/naps_code_club/master/lessons/week2/week2.ino
 
 Then click the
 ![](https://github.com/sgould/naps_code_club/blob/master/images/menu.png) button and choose Load to read in the file into CodeBender. Compile it and upload it to the Arduino.
