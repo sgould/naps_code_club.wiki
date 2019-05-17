@@ -1,5 +1,3 @@
-# Week 2
-
 This week we're going to explore communicating with the Arduino from your computer via the USB port. This is called a serial interface. We have pre-loaded a mastermind guessing game on your Arduino. 
 
 1. Plug the Arduino into your computer. You should see a flashing sequence on the LEDs.
@@ -12,7 +10,11 @@ This week we're going to explore communicating with the Arduino from your comput
 ![](https://github.com/sgould/naps_code_club/blob/master/images/serial.png)
 
 4. Instructions should come up in the Serial Monitor window. You can now play a game of mastermind. Press the reset button on the Arduino to re-start the game.
- 
+
+**Now let's start writing code...**
+
+***
+
 ## Hello World
 
 TODO
