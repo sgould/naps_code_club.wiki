@@ -112,11 +112,25 @@ Start with the Hello World program and modify it as outlined in the instructions
 
 **In the `setup()`** function:
 
-TODO
+1. Make sure the LED are pin modes are set to `OUTPUT` and the LEDs are turned off (write `LOW`)
+2. Make sure the serial port is initialized like in your Hello World program
+3. Generate a random number between 1 and 10. Store it in a global variable called `secret_number`
+4. Print out a message to the serial port asking the user to guess the number, e.g.,
+```
+  Serial.println("Guess a number between 1 and 10.");
+```
 
 **In the `loop()`** function:
 
-TODO
+1. Wait for input from the serial port using the following code
+```
+  // wait for serial input
+  while (Serial.available() == 0) {
+    // do nothing
+  }
+```
+
+2. Read the user's guess into a variable called `guess`. The code below also shows how to get rid of any extra stuff sent over the serial port (such as text written after the guess or a code to say that the Enter key was pressed).
 
 ```
   // get the guess
@@ -126,3 +140,29 @@ TODO
     Serial.read();
   }
 ```
+
+3. Check if the guess was correct, too low, or too high and respond appropriately by sending a message back over the serial port and turning on the corresponding LED. The following code snippet shows you how to check the guess against the secret.
+
+```
+if (guess > secret_number) {
+    // write code here for when the guess is too high
+
+  } else if (guess < secret_number) {
+    // write code here for when the guess is too low
+
+  } else {
+    // write code here for when the guess is correct
+
+  }
+```
+
+After writing to the serial port (using `println`) you may want to make sure that the message is displayed on the serial monitor before continuing with your code. This is done using the `Serial.flush()` command, so your code may look something like:
+
+```
+    Serial.println(String(guess) + " is too low. Guess again.");
+    Serial.flush();
+```
+
+4. Compile your code regularly to check for mistakes. Once you think you have it working upload it to your Arduino and try playing the game. A new random number should be generated each time you play.
+
+
