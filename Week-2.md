@@ -17,7 +17,7 @@ This week we're going to explore communicating with the Arduino from your comput
 
 ## Hello World
 
-TODO
+We'll start with a small program that asks the user for to type their name and then prints a hello message. Remember the program is running on the Arduino and communicating with the computer via the USB interface.
 
 ```
 void setup() {
@@ -48,20 +48,76 @@ Then click the
 
 ## Inputting Strings and Numbers
 
-TODO
-
+**Variables** are where your program stores data. Variables can have different **types** such as `int` for numbers and `String` to text (words and sentences). To read in a number or text variable from the Serial interface use
 ```
 String text = Serial.readString();
 ```
-
+or
 ```
 int number = Serial.parseInt();
 ```
+respectively.
+
+Variables need to be declared with their type the first time they are used (or even before they are used). After that you don't need to add the type. For example,
+```
+String text;
+text = Serial.readString();
+```
+
+Note that variables are not available everywhere. Programmers call this the variable's **scope**. This can sometimes be confusing because two variables can have the same name but different scope (and so hold different data). The following is an example what can go wrong because of scope.
+
+```
+void setup() {
+  String name = "Stephen";
+}
+
+void loop() {
+  Serial.println("Hello " + name);
+}
+```
+
+This code results in an error because the variable `name` is only defined in the `setup()` function and not available in the `loop()` function. One way to get around this is to give the variable **global** scope. For example:
+
+```
+String name;
+
+void setup() {
+  name = "Stephen";
+}
+
+void loop() {
+  Serial.println("Hello " + name);
+}
+```
+
+Now both functions have access to the (global) variable `name`. Note, that global scope should only be used when a variable needs to be accessed in a bunch of different places. Otherwise declare the variable only where it will be used.
 
 ## Generating Random Numbers
 
 TODO
 
+```
+  // choose a random number
+  randomSeed(analogRead(0));
+  random_number = random(10) + 1;
+```
+
+
 ## Write Your Own Guessing Game
 
+**In the `setup()`** function:
+
 TODO
+
+**In the `loop()`** function:
+
+TODO
+
+```
+  // get the guess
+  int guess = Serial.parseInt();
+  // clear buffer
+  while (Serial.available() > 0) {
+    Serial.read();
+  }
+```
