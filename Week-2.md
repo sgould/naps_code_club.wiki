@@ -9,7 +9,7 @@ This week we're going to explore communicating with the Arduino from your comput
 3. Open a serial interface by clicking on the Serial Monitor button:
 ![](https://github.com/sgould/naps_code_club/blob/master/images/serial.png)
 
-4. Instructions should come up in the Serial Monitor window. You can now play a game of mastermind. Press the reset button on the Arduino to re-start the game.
+4. Instructions should come up in the Serial Monitor window. You can now play a game of mastermind. The LED pattern will tell you the positions you got right. Press the reset button on the Arduino to re-start the game.
 
 **Now let's start writing code...**
 
@@ -17,7 +17,7 @@ This week we're going to explore communicating with the Arduino from your comput
 
 ## Hello World
 
-We'll start with a small program that asks the user for to type their name and then prints a hello message. Remember the program is running on the Arduino and communicating with the computer via the USB interface.
+We'll start with a small program that asks the user for to type their name and then prints a hello message. Remember the program is running on the Arduino and communicating with the computer via the USB port.
 
 ```
 void setup() {
@@ -94,7 +94,7 @@ Now both functions have access to the (global) variable `name`. Note, that globa
 
 ## Generating Random Numbers
 
-TODO
+Sometimes you'll want to generate random numbers. For example, when programming the mastermind game. Computers can't generate true random numbers but generate what are called pseudo-random numbers. The following code snippet shows you how to generate a random number between 1 and 10.
 
 ```
   // choose a random number
@@ -102,8 +102,13 @@ TODO
   random_number = random(10) + 1;
 ```
 
+Don't forget to make `random_number` a global variable so that you can set it inside the `setup()` function and use it inside the `loop()` function.
 
 ## Write Your Own Guessing Game
+
+Now write your own guessing game competition. The idea is to generate a random number between 1 and 10 and have a user guess the number. After each guess you should tell the user whether their guess is correct, too low, or too high. You can light the yellow LED if it's correct, the green LED if it's too low, and the red LED if it's too high.
+
+Start with the Hello World program and modify it as outlined in the instructions below. Work in groups and don't forget to share who gets to type.
 
 **In the `setup()`** function:
 
