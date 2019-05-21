@@ -21,6 +21,8 @@ Programming concepts: variables and statements, inputting text (`Serial.readStri
 
 Programming concepts: conditional execution (`if-then-else`). Generating random numbers. Continue writing guessing game through serial interface.
 
+Continue with the [Week 2 Handout](https://github.com/sgould/naps_code_club/wiki/Week-2)
+
 # Week 4
 
 Robotic concepts: pins and I/O.
