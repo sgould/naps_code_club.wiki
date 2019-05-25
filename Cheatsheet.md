@@ -158,8 +158,26 @@ void setup() {
     randomSeed(analogRead(0));
     secret_number = random(10) + 1;
 }
+```
 
 ## Controlling Motors and Servos
 
 TODO
+
+```
+const int SERVO_PIN = 5;
+
+void setup() 
+{
+    pinMode(SERVO_PIN, OUTPUT);
+}
+
+void loop() 
+{
+    analogWrite(SERVO_PIN, 0);
+    delay(1000);
+    analogWrite(SERVO_PIN, 90);
+    delay(1000);
+}
+```
 
