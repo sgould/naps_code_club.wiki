@@ -12,13 +12,85 @@ We will be using two different types of Arduino microcomputers. The first is an 
 
 ## C Programming
 
+We write code for the Arduino in the C programming language. This is a little more complicated than block programming or even Python. In C programs are *compiled* before they can be run. Compiling a program may produce errors (sometimes called *syntax errors*) that you need to fix before your code will run. The following list of things will help reduce the errors in your code:
+
+* Statements in C end in a `;` (semi-colon)
+* Keywords, function names and variable names) are case-sensitive
+* Multiple statements should be wrapped in braces `{ }` (curly brackets)
+* Comments start with `//` and the rest of the line is then ignored by the compiler
+* Whitespace (e.g., at the beginning of a line) does not matter in C but will help make your code more readable; you do need to put spaces between words
+
+## Structure of Ardunio Code
+
+TODO
+
+```
+// global variables and other useful functions go here
+
+void setup()
+{
+    // code run once when the board is first powered or reset
+    // often used to set up hardware and serial interfaces
+}
+
+void loop()
+{
+    // code that keeps repeating every time the function finishes
+}
+```
+
 ## CodeBender
 
+To compile code and upload it to the Arduino we will use CodeBender. You can access CodeBender from the following URL. Replace `*NAPS_PASS_WORD*` replaced with the password provided for Code Club.
 ```
 https://edu.codebender.cc/class/*NAPS_PASS_WORD*
 ```
 
-Replace `*NAPS_PASS_WORD*` with the password provided for Code Club.
+Make sure your also have the CodeBender App installed on your Chromebook. You can get it from the Chrome store.
 
--- Make sure the CodeBender App is installed from the Chrome store
+To get the code onto the Arduino you must first connect the board to your computer via the USB port (and make sure it's powered if using the littleBits board). You then need to compile your code ![](https://github.com/sgould/naps_code_club/blob/master/images/compile.png)
+and upload it ![](https://github.com/sgould/naps_code_club/blob/master/images/upload.png). Make sure you have the right board (sometimes called device) selected. You will get an error message if your code fails to compile or can't be uploaded.
+
+You can save your code to your computer by clicking the ![](https://github.com/sgould/naps_code_club/blob/master/images/menu.png) button and choosing *Save*. Previously saved code can be loaded into CodeBender by clicking the ![](https://github.com/sgould/naps_code_club/blob/master/images/menu.png) button and choosing *Load*.
+
+## Serial Communications
+
+Communication between the Arduino and your computer can be done via the serial interface. Click 
+![](https://github.com/sgould/naps_code_club/blob/master/images/serial.png) to open the *Serial Monitor*. Then click *Connect* to connect to your Ardunio. Click *Disconnect* when your finished.
+
+# Code Examples
+
+## Flashing LED
+
+```
+const int RED_PIN = 12;
+
+void setup() 
+{
+    pinMode(RED_PIN, OUTPUT);
+    digitalWrite(RED_PIN, LOW); 
+}
+
+void loop()
+{
+    digitalWrite(RED_PIN, HIGH);
+    delay(1000);
+    digitalWrite(RED_PIN, LOW);
+    delay(1000);
+}
+```
+
+## Serial Communications
+
+### Hello World
+
+
+### Reading an Integer
+
+### Reading Text
+
+## Generating Random Numbers
+
+## Controlling Motors and Servos
+
 
