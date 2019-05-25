@@ -127,15 +127,6 @@ The following code snippet shows you how to read a single integer (i.e., whole n
 ### Reading Text
 
 ```
-void setup()
-{
-    // initialize serial port and wait for it to open
-    Serial.begin(9600);
-    while (!Serial) {
-        // do nothing
-    }
-}
-
 void loop()
 {
     // print message and wait for reply
@@ -155,7 +146,8 @@ void loop()
 ```
 int secret_number;
 
-void setup() {
+void setup() 
+{
     // choose a random number between 1 and 10
     randomSeed(analogRead(0));
     secret_number = random(10) + 1;
