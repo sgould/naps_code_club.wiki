@@ -22,8 +22,6 @@ We write code for the Arduino in the C programming language. This is a little mo
 
 ## Structure of Ardunio Code
 
-TODO
-
 ```
 // global variables and other useful functions go here
 
@@ -84,13 +82,84 @@ void loop()
 
 ### Hello World
 
+```
+void setup() {
+    // initialize serial port and wait for it to open
+    Serial.begin(9600);
+    while (!Serial) {
+        // do nothing while waiting for computer
+    }
+
+    // print hello message
+    Serial.println("Hello");
+}
+
+void loop()
+{
+    // do nothing
+}
+```
 
 ### Reading an Integer
 
+The following code snippet shows you how to read a single integer (i.e., whole number) from the serial interface. It assumes that the serial interface has been initialized like in the Hello World example.
+
+```
+    // wait for serial input
+    while (Serial.available() == 0) {
+        // do nothing
+    }
+
+    // get the number
+    int number = Serial.parseInt();
+    // clear the buffer
+    while (Serial.available() > 0) {
+        Serial.read();
+    }
+
+    // write the number that was read
+    Serial.println("You entered " + String(number));
+    Serial.flush();
+```
+
 ### Reading Text
+
+```
+void setup()
+{
+    // initialize serial port and wait for it to open
+    Serial.begin(9600);
+    while (!Serial) {
+        // do nothing
+    }
+}
+
+void loop()
+{
+    // print message and wait for reply
+    Serial.println("What is your name?");
+    while (Serial.available() == 0) {
+        // do nothing
+    }
+
+    // get the reply
+    String name = Serial.readString();
+    Serial.println("Hello " + name);
+}
+```
 
 ## Generating Random Numbers
 
+```
+int secret_number;
+
+void setup() {
+    // choose a random number between 1 and 10
+    randomSeed(analogRead(0));
+    secret_number = random(10) + 1;
+}
+
 ## Controlling Motors and Servos
 
+TODO
 
