@@ -22,6 +22,8 @@ We write code for the Arduino in the C programming language. This is a little mo
 
 ## Structure of Ardunio Code
 
+Programs for Arduino are sometimes called a *Sketch* and have the following basic structure:
+
 ```
 // global variables and other useful functions go here
 
