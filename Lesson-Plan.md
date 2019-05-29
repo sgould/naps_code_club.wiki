@@ -25,7 +25,7 @@ Programming concepts: conditional execution (`if-then-else`). Generating random 
 
 # Week 4
 
-Robotic concepts: pins and I/O.
+Robotic concepts: pins and I/O (analog and digital).
 Extend guessing game to use red, yellow and green LEDs (red too high, green too low, yellow right). Play around with different flashing patterns (e.g., red and green for right).
 
 # Week 5
