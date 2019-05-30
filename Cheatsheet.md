@@ -190,4 +190,7 @@ void loop()
 
 ### Turning Motor in Either Direction
 
-Setting the littleBits motor (o25) to **var** mode will allow you to turn it in either direction: `analogWrite(MOTOR_PIN, 0);` is full speed backwards, `analogWrite(MOTOR_PIN, 128);` is stopped, and `analogWrite(MOTOR_PIN, 255);` is full speed forwards.
+Setting the littleBits motor (o25) to **var** mode will allow you to turn it in either direction:
+* `analogWrite(MOTOR_PIN, 0);` is full speed backwards,
+* `analogWrite(MOTOR_PIN, 128);` is stopped, and
+* `analogWrite(MOTOR_PIN, 255);` is full speed forwards.
