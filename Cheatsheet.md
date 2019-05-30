@@ -157,22 +157,38 @@ void setup()
 
 ## Controlling Motors and Servos
 
-TODO
+When a voltage is applied to a motor is spins around and around whereas when a voltage is applied to a servo is turns to a specific location (and stops). The higher the voltage the faster a motor will spin; the higher the voltage the further a servo will turn. The littleBits motor (o25) and servo (o11) should be connected to **analog** outputs and the motor set to **ccw** or **cw** for turning anti-clockwise to clockwise, respectively. The furthest the servo can turn is 180 degrees (corresponding to an analog output value of `255`).
 
 ```
+const int MOTOR_PIN = 9;
 const int SERVO_PIN = 5;
 
 void setup() 
 {
+    pinMode(MOTOR_PIN, OUTPUT);
+    analogWrite(MOTOR_PIN, 0);
     pinMode(SERVO_PIN, OUTPUT);
+    analogWrite(SERVO_PIN, 0);
 }
 
 void loop() 
 {
+    // motor stopped and servo at 0 degrees
+    analogWrite(MOTOR_PIN, 0);
     analogWrite(SERVO_PIN, 0);
-    delay(1000);
-    analogWrite(SERVO_PIN, 90);
-    delay(1000);
+    delay(2000);
+    // motor half speed and servo at 90 degrees
+    analogWrite(MOTOR_PIN, 128);
+    analogWrite(SERVO_PIN, 128);
+    delay(2000);
+    // motor full speed and servo at 180 degrees
+    analogWrite(MOTOR_PIN, 255);
+    analogWrite(SERVO_PIN, 255);
+    delay(2000);
 }
 ```
+
+### Turning Motor in Either Direction
+
+TODO
 
