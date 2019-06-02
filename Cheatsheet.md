@@ -40,6 +40,8 @@ void loop()
 }
 ```
 
+There can be only one `setup()` function and one `loop()` function in your program, so when you cut-and-paste code snippets below make sure to put the code between the braces (`{` and `}`) of these functions, if they're already there.
+
 ## CodeBender
 
 To compile code and upload it to the Arduino we will use CodeBender. You can access CodeBender from the following URL. Replace `*NAPS_PASS_WORD*` replaced with the password provided for Code Club.
