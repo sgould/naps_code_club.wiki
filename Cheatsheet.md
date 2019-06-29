@@ -6,7 +6,7 @@ https://github.com/sgould/naps_code_club/wiki/cheatsheet
 
 # Arduinos
 
-We will be using two different types of Arduino microcomputers. The first is an Arduino Nano (**Arduino Nano w/ ATmega368**). We have wired four LEDs onto the board, but only one LED can be on at a time. The second is a littleBits Arduino board (**Arduino Leonardo**). It allows you to interface with other littleBits components. The Arduino Nano can be powered from the USB port but the littleBits Arduino requires a separate source of power. Both Arduinos are programmed by connecting them to a computer via the USB port and uploading a program. They keep the last program that was uploaded.
+We will be using two different types of Arduino microcomputers. The first is an Arduino Nano (**Arduino Nano w/ ATmega368**). We have wired four LEDs onto the board, two buttons and a 4-digit display. The second is a littleBits Arduino board (**Arduino Leonardo**). It allows you to interface with other littleBits components. The Arduino Nano can be powered from the USB port but the littleBits Arduino requires a separate source of power. Both Arduinos are programmed by connecting them to a computer via the USB port and uploading a program. They keep the last program that was uploaded.
 
 ![](https://github.com/sgould/naps_code_club/blob/master/images/arduino.jpg)
 
@@ -199,4 +199,5 @@ Setting the littleBits motor (o25) to **var** mode will allow you to turn it in 
 
 ## Proximity Sensor
 
-TODO
+The littleBits proximity sensor (i8) should be connected to one of the analog inputs (A0 or A1). When read into a variable with `analogRead(A0);` it will return a number from 0 to 1023.
+
