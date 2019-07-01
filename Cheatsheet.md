@@ -156,6 +156,11 @@ void setup()
     secret_number = random(10) + 1;
 }
 ```
+## Buttons
+
+Buttons are connected to digital inputs. The following code shows you how to check if a button is pressed. 
+
+TODO
 
 ## Controlling Motors and Servos
 
