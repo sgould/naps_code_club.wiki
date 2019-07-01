@@ -160,7 +160,29 @@ void setup()
 
 Buttons are connected to digital inputs. The following code shows you how to check if a button is pressed. 
 
-TODO
+```
+const int LEFT_BUTTON = A5; // left button pin
+const int RIGHT_BUTTON = 4; // right button pin
+
+void setup() 
+{
+  // setup button pins as input
+  pinMode(LEFT_BUTTON, INPUT_PULLUP);
+  pinMode(RIGHT_BUTTON, INPUT_PULLUP);
+}
+
+void loop()
+{
+  // check if left button is down
+  if (digitalRead(LEFT_BUTTON) == LOW) {
+    // do something
+    // wait for button to be released
+    while (digitalRead(LEFT_BUTTON) == LOW) {
+      delay(1);
+    }
+  }
+}
+```
 
 ## Controlling Motors and Servos
 
