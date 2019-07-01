@@ -19,6 +19,7 @@ We write code for the Arduino in the C programming language. This is a little mo
 * Multiple statements should be wrapped in braces `{ }` (curly brackets)
 * Comments start with `//` and the rest of the line is then ignored by the compiler
 * Whitespace (e.g., indentation at the beginning of a line) does not matter in C but will help make your code more readable; you do need to put spaces between words
+* `if` and `while` statements (called conditional execution) can be nested (i.e., one inside the other)
 * Some of the important keywords and symbols in C are: `break`, `case`, `char`, `const`, `continue`, `default`, `else`, `float`, `for`, `if`, `int`, `return`, `switch`, `void`, `while`, `\\`, `*`, `;`, `{ }`, `( )`, `[ ]`, `.`, `&`. You should know what most of these mean, and may encounter others in code that you look at from time-to-time. Many maths symbols have the usual meaning: `+`, `-`, `*`, `/` and `=`. Comparison and logical operators are a little different: `==` (is equal to), `!=` (is not equal to), `<=` (is less than or equal to), `>=` (is greater than or equal to), `&&` (logical and), `||` (logical or).
 
 ## Structure of Ardunio Code
@@ -166,21 +167,23 @@ const int RIGHT_BUTTON = 4; // right button pin
 
 void setup() 
 {
-  // setup button pins as input
-  pinMode(LEFT_BUTTON, INPUT_PULLUP);
-  pinMode(RIGHT_BUTTON, INPUT_PULLUP);
+    // setup button pins as input
+    pinMode(LEFT_BUTTON, INPUT_PULLUP);
+    pinMode(RIGHT_BUTTON, INPUT_PULLUP);
 }
 
 void loop()
 {
-  // check if left button is down
-  if (digitalRead(LEFT_BUTTON) == LOW) {
-    // do something
-    // wait for button to be released
-    while (digitalRead(LEFT_BUTTON) == LOW) {
-      delay(1);
+    // check if left button is down
+    if (digitalRead(LEFT_BUTTON) == LOW) {
+      
+        // do something
+
+        // wait for button to be released
+        while (digitalRead(LEFT_BUTTON) == LOW) {
+            delay(1);
+        }
     }
-  }
 }
 ```
 
